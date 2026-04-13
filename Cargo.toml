@@ -81,8 +81,8 @@ clap = { version = "4.5.60", features = ["deprecated"] }
 clap-verbosity-flag = { version = "3", default-features = false }
 clap_complete = "4"
 clap_mangen = "0.3.0"
-cot = { version = "0.6.0", path = "cot" }
-cot_core = { version = "0.6.0", path = "cot-core" }
+cot = { version = "0.7.0", path = "cot" }
+cot_core = { version = "0.6.1", path = "cot-core" }
 cot_codegen = { version = "0.6.0", path = "cot-codegen" }
 cot_macros = { version = "0.6.0", path = "cot-macros" }
 criterion = "0.8"
